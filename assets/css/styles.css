@@ -9,13 +9,9 @@
 
 @keyframes linkHover{
     0%{
-        letter-spacing: normal;
+        transform: none;
     }
     100%{
-        letter-spacing: .15rem;
+        transform: translateZ(10px);
     }
-}
-
-.equal-height {
-    min-height: 50vh; /* Adjust this value as needed */
 }
